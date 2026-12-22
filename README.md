@@ -86,7 +86,7 @@ OCR and data extraction from PDFs, invoices and images in English, Hindi and Ara
 ### 📊 GitHub
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=TarunKayat&bg_color=0d1117&color=93c5fd&line=2563eb&point=ffffff&area=true&hide_border=true" width="100%" alt="Contribution graph" />
+  <img src="https://ghchart.rshah.org/2563eb/TarunKayat" width="100%" alt="Contribution chart" />
 </p>
 
 <div align="center">
