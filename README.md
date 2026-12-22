@@ -131,12 +131,12 @@ OCR and data extraction from PDFs, invoices and images in English, Hindi and Ara
 | Project | Stack |
 |---|---|
 | **[rag-2.0](https://github.com/TarunKayat/rag-2.0)**<br/>Production RAG: hybrid search, reranking, verified citations, built-in evals | `Python` `Qdrant` `FastAPI` |
-| **[investor-chatbot](https://github.com/TarunKayat/investor-chatbot)**<br/>Answers investor questions from company PDFs, in English and Japanese | `FAISS` `Gemini` |
+| **[investor-chatbot](https://github.com/TarunKayat/investor-chatbot)**<br/>Answers investor questions from annual reports in English and Japanese, with page citations and a cached search index | `FAISS` `Gemini` `Tested` |
 | **[yukti-ai-personal](https://github.com/TarunKayat/yukti-ai-personal)**<br/>Voice assistant with a 3D avatar and long-term memory | `Groq` `Mem0` |
 | **[insta-comment-automation](https://github.com/TarunKayat/insta-comment-automation)**<br/>Comment a keyword on Instagram and get a DM automatically | `FastAPI` `Graph API` |
 | **[prompt-AI](https://github.com/TarunKayat/prompt-AI)**<br/>Compare LLMs and prompts side by side, with cost tracking | `FastAPI` `OpenRouter` |
-| **[Resume-Analyzer](https://github.com/TarunKayat/Resume-Analyzer)**<br/>ATS score, skill gaps and mock interviews for your resume | `Streamlit` `Gemini` |
-| **[House-Price-Prediction](https://github.com/TarunKayat/House-Price-Prediction)**<br/>Predicts Bengaluru house prices from area, bathrooms and BHK | `Scikit-learn` `Streamlit` |
+| **[Resume-Analyzer](https://github.com/TarunKayat/Resume-Analyzer)**<br/>ATS score against a job description, job-specific skill gaps, AI feedback and mock interviews. Works without an API key | `Streamlit` `Gemini` `Tested` |
+| **[House-Price-Prediction](https://github.com/TarunKayat/House-Price-Prediction)**<br/>Predicts Bengaluru house prices from location, area and rooms. R² 0.73, average error about 20% | `Scikit-learn` `Streamlit` `Tested` |
 
 > **Now building:** multilingual document intelligence with vision-language models (Qwen2.5-VL, InternVL).
 
