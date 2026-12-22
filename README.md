@@ -1,64 +1,98 @@
-# Hi, I'm Tarun Kayat 👋
+<div align="center">
 
-### AI Engineer · Generative AI · LLMs · RAG · AI Agents
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:2563eb&height=180&section=header&text=Tarun%20Kayat&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=AI%20Engineer%20%E2%80%A2%20Bizfy%20Solutions&descAlignY=58&descSize=18" width="100%" alt="Tarun Kayat — AI Engineer" />
 
-I build practical AI systems for enterprise automation, knowledge retrieval and intelligent document processing: LLM-powered agents, RAG pipelines and workflow automation.
+<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=20&pause=1200&color=2563EB&center=true&vCenter=true&width=520&lines=I+build+AI+agents+that+get+work+done;RAG+chatbots+over+your+documents;Gmail%2C+Drive%2C+Outlook+%26+SharePoint+integrations;Document+intelligence+%26+OCR" alt="What I build" />
 
-- 💼 **AI Engineer Intern** at **Bizfy Solutions LLP** (July 2026 – present)
-- 🔭 Working on **Ask G1**, an AI agent workspace with chat, tool calling and workflow automation
-- 🌱 Currently exploring **vision-language models** for multilingual document intelligence and OCR
-- 🎓 B.Tech in Information Technology, Malwa Institute of Science and Technology (RGPV), 2022–2026
-- 📍 Indore, Madhya Pradesh, India
+<a href="mailto:tarunkayat100@gmail.com"><img src="https://img.shields.io/badge/Email-tarunkayat100%40gmail.com-2563eb?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+<a href="https://tarunkayat.github.io"><img src="https://img.shields.io/badge/Website-tarunkayat.github.io-0f172a?style=for-the-badge&logo=githubpages&logoColor=white" /></a>
+<img src="https://img.shields.io/badge/Indore-India-64748b?style=for-the-badge&logo=googlemaps&logoColor=white" />
 
-## ⚡ What I can build for you
+</div>
 
-| | Capability | Example |
-|---|---|---|
-| 🤖 | **AI agents & assistants** that chat, call tools and take actions in your apps | Ask G1 agent workspace, Yukti voice assistant |
-| 📚 | **RAG chatbots** that answer questions from your own documents, with citations | rag-2.0, Investor Relations chatbot |
-| 🔗 | **Integrations** with Gmail, Google Drive, Outlook, SharePoint and other APIs, with secure OAuth 2.0 login | Ask G1 integrations |
-| ⚙️ | **Workflow automation** that removes repetitive work, such as auto email and Instagram DM bots | insta-comment-automation |
-| 📄 | **Document intelligence & OCR** that extracts data from PDFs, invoices and images | OCR system (in development) |
-| 🧪 | **LLM evaluation tools** to compare models, prompts and costs | prompt-AI |
-| 🚀 | **Production-ready backends** with FastAPI, PostgreSQL, Redis and Docker | Most projects below |
+---
 
-## 💼 What I work on
+### 👨‍💻 About
 
-At Bizfy, on **Ask G1 (AI Agent Workspace)**:
-- Google Workspace and Microsoft 365 integrations: Gmail, Drive, Docs, Sheets, Calendar, Outlook, OneDrive and SharePoint
-- OAuth 2.0 authentication and authorization for connected services
-- LLM-powered workflow generation: tool arguments, conditional logic, approval steps and execution error handling
-- AI-generated email workflows, RAG APIs and document intelligence
+AI Engineer at **Bizfy Solutions LLP**, building **Ask G1**, an AI agent workspace. I work on the agent's tool calling, workflow generation, and its connections to Google Workspace and Microsoft 365.
 
-## 🛠️ Tech stack
+On the side I build RAG systems, automation bots and document-AI tools. B.Tech IT, RGPV '26.
 
-**Languages:** Python · SQL · TypeScript
-**AI & ML:** Generative AI · LLMs · Prompt Engineering · RAG · AI Agents · NLP · OCR · Computer Vision · PyTorch · TensorFlow · Scikit-learn
-**Frameworks:** FastAPI · Flask · Streamlit · Next.js · Hugging Face Transformers · SentenceTransformers · Pandas · NumPy
-**Vector search:** FAISS · Qdrant · pgvector · BM25 · Semantic Search
-**Integrations:** REST APIs · MCP · OAuth 2.0 · Tool Calling · Workflow Automation
-**Data & infra:** PostgreSQL · Redis · MinIO · SQLite · Docker · Docker Compose
-**Tools:** Git · GitHub · VS Code · Linux
+### ⚡ What I build
 
-## 🚀 Featured projects
+<table>
+<tr>
+<td width="50%" valign="top">
 
-| Project | What it does | Stack |
-|---|---|---|
-| [**rag-2.0**](https://github.com/TarunKayat/rag-2.0) | Production RAG API: hybrid retrieval (vector + BM25), query rewriting, HyDE, cross-encoder reranking, verified citations and built-in evaluation | Python, Qdrant, FastAPI |
-| [**investor-chatbot**](https://github.com/TarunKayat/investor-chatbot) | Multilingual (English and Japanese) RAG chatbot that answers questions from investor relations documents | Python, FAISS, SentenceTransformers, Gemini, PyMuPDF |
-| [**yukti-ai-personal**](https://github.com/TarunKayat/yukti-ai-personal) | Voice assistant with a 3D avatar, streaming replies, chat history and long-term memory | Python, Groq, Mem0 |
-| [**insta-comment-automation**](https://github.com/TarunKayat/insta-comment-automation) | Self-hosted bot that DMs people who comment a keyword on Instagram posts, with an admin dashboard for rules | FastAPI, Instagram Graph API, SQLite |
-| [**prompt-AI**](https://github.com/TarunKayat/prompt-AI) | Prompt evaluation tool: playground, model comparison, history, analytics and cost estimation | FastAPI, OpenRouter |
-| [**Resume-Analyzer**](https://github.com/TarunKayat/Resume-Analyzer) | ATS-style resume scoring against job descriptions, skill-gap detection and mock interviews | Python, Streamlit, Gemini |
+**🤖 AI Agents**<br/>
+Agents that chat, call tools and run multi-step workflows with approvals.
 
-**In development:** a Multilingual AI Document Intelligence & OCR system. It evaluates vision-language models (Qwen2.5-VL, InternVL) on English, Hindi and Arabic documents, and extracts structured data from invoices and business documents.
+</td>
+<td width="50%" valign="top">
 
-## 🎯 Interests
+**📚 RAG Systems**<br/>
+Chatbots that answer from your documents, with hybrid search and citations.
 
-Generative AI & LLM Engineering · AI Agent Development · RAG · Machine Learning & NLP · Intelligent Document Processing · AI Workflow Automation
+</td>
+</tr>
+<tr>
+<td valign="top">
 
-## 📫 Connect
+**🔗 Integrations**<br/>
+Gmail, Drive, Sheets, Calendar, Outlook, OneDrive and SharePoint, with OAuth 2.0.
 
-📧 [tarunkayat100@gmail.com](mailto:tarunkayat100@gmail.com)
+</td>
+<td valign="top">
 
-Open to collaborating on AI agents, RAG and automation projects.
+**📄 Document AI**<br/>
+OCR and data extraction from PDFs, invoices and images in English, Hindi and Arabic.
+
+</td>
+</tr>
+</table>
+
+### 🛠️ Stack
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,ts,fastapi,flask,nextjs,react,postgres,redis,docker,pytorch,tensorflow,sklearn,git,linux&perline=7" alt="Tech stack" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/LLMs-111827?style=flat-square" />
+  <img src="https://img.shields.io/badge/RAG-111827?style=flat-square" />
+  <img src="https://img.shields.io/badge/MCP-111827?style=flat-square" />
+  <img src="https://img.shields.io/badge/OAuth_2.0-111827?style=flat-square" />
+  <img src="https://img.shields.io/badge/FAISS-111827?style=flat-square" />
+  <img src="https://img.shields.io/badge/Qdrant-111827?style=flat-square" />
+  <img src="https://img.shields.io/badge/pgvector-111827?style=flat-square" />
+  <img src="https://img.shields.io/badge/Hugging_Face-111827?style=flat-square&logo=huggingface" />
+  <img src="https://img.shields.io/badge/Gemini-111827?style=flat-square&logo=googlegemini" />
+  <img src="https://img.shields.io/badge/Groq-111827?style=flat-square" />
+</p>
+
+### 🚀 Projects
+
+| | Project | |
+|:-:|---|---|
+| 🔎 | **[rag-2.0](https://github.com/TarunKayat/rag-2.0)**<br/>Production RAG: hybrid search, reranking, verified citations, built-in evals | `Python` `Qdrant` `FastAPI` |
+| 💬 | **[investor-chatbot](https://github.com/TarunKayat/investor-chatbot)**<br/>Answers investor questions from company PDFs, in English and Japanese | `FAISS` `Gemini` |
+| 🗣️ | **[yukti-ai-personal](https://github.com/TarunKayat/yukti-ai-personal)**<br/>Voice assistant with a 3D avatar and long-term memory | `Groq` `Mem0` |
+| 📩 | **[insta-comment-automation](https://github.com/TarunKayat/insta-comment-automation)**<br/>Comment a keyword on Instagram and get a DM automatically | `FastAPI` `Graph API` |
+| 🧪 | **[prompt-AI](https://github.com/TarunKayat/prompt-AI)**<br/>Compare LLMs and prompts side by side, with cost tracking | `FastAPI` `OpenRouter` |
+| 📝 | **[Resume-Analyzer](https://github.com/TarunKayat/Resume-Analyzer)**<br/>ATS score, skill gaps and mock interviews for your resume | `Streamlit` `Gemini` |
+
+> 🚧 **Now building:** multilingual document intelligence with vision-language models (Qwen2.5-VL, InternVL).
+
+### 📊 GitHub
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=TarunKayat&bg_color=0d1117&color=93c5fd&line=2563eb&point=ffffff&area=true&hide_border=true" width="100%" alt="Contribution graph" />
+</p>
+
+<div align="center">
+
+**Have an AI or automation idea? [Let's talk →](mailto:tarunkayat100@gmail.com)**
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2563eb,100:0f172a&height=100&section=footer" width="100%" />
+
+</div>
