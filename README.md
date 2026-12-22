@@ -51,24 +51,17 @@ OCR and data extraction from PDFs, invoices and images in English, Hindi and Ara
 </tr>
 </table>
 
-### Stack
+### Technical Skills
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,ts,fastapi,flask,nextjs,react,postgres,redis,docker,pytorch,tensorflow,sklearn,git,linux&perline=7" alt="Tech stack" />
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/LLMs-111827?style=flat-square" />
-  <img src="https://img.shields.io/badge/RAG-111827?style=flat-square" />
-  <img src="https://img.shields.io/badge/MCP-111827?style=flat-square" />
-  <img src="https://img.shields.io/badge/OAuth_2.0-111827?style=flat-square" />
-  <img src="https://img.shields.io/badge/FAISS-111827?style=flat-square" />
-  <img src="https://img.shields.io/badge/Qdrant-111827?style=flat-square" />
-  <img src="https://img.shields.io/badge/pgvector-111827?style=flat-square" />
-  <img src="https://img.shields.io/badge/Hugging_Face-111827?style=flat-square&logo=huggingface" />
-  <img src="https://img.shields.io/badge/Gemini-111827?style=flat-square&logo=googlegemini" />
-  <img src="https://img.shields.io/badge/Groq-111827?style=flat-square" />
-</p>
+| | |
+|---|---|
+| **Programming** | Python, SQL |
+| **AI & Machine Learning** | Generative AI, LLMs, Prompt Engineering, RAG, AI Agents, NLP, OCR, Computer Vision, Scikit-learn, TensorFlow, PyTorch |
+| **Frameworks & Libraries** | FastAPI, Flask, Streamlit, Pandas, NumPy, Transformers, SentenceTransformers |
+| **Vector Search** | FAISS, Vector Embeddings, Semantic Search |
+| **Backend & Integrations** | REST APIs, MCP, OAuth 2.0, Tool Calling, Workflow Automation |
+| **Databases & Infrastructure** | PostgreSQL, pgvector, Redis, MinIO, Docker, Docker Compose |
+| **Developer Tools** | Git, GitHub, VS Code, Linux |
 
 ### Projects
 
