@@ -136,6 +136,7 @@ OCR and data extraction from PDFs, invoices and images in English, Hindi and Ara
 | **[insta-comment-automation](https://github.com/TarunKayat/insta-comment-automation)**<br/>Comment a keyword on Instagram and get a DM automatically | `FastAPI` `Graph API` |
 | **[prompt-AI](https://github.com/TarunKayat/prompt-AI)**<br/>Compare LLMs and prompts side by side, with cost tracking | `FastAPI` `OpenRouter` |
 | **[Resume-Analyzer](https://github.com/TarunKayat/Resume-Analyzer)**<br/>ATS score, skill gaps and mock interviews for your resume | `Streamlit` `Gemini` |
+| **[House-Price-Prediction](https://github.com/TarunKayat/House-Price-Prediction)**<br/>Predicts Bengaluru house prices from area, bathrooms and BHK | `Scikit-learn` `Streamlit` |
 
 > **Now building:** multilingual document intelligence with vision-language models (Qwen2.5-VL, InternVL).
 
